@@ -1,6 +1,8 @@
 ---
 title: Contact
-description: Contact the ISOLDE study coordinators at the Donders Institute for Brain, Cognition and Behaviour in Nijmegen, the Netherlands.
+description: >-
+  Contact the ISOLDE study coordinators at the Donders Institute for Brain,
+  Cognition and Behaviour in Nijmegen, the Netherlands.
 address:
   heading: Coordinating research institute
   lines:
@@ -8,5 +10,4 @@ address:
     - Radboud University Medical
     - Center Kapittelweg 29, 6525 EN Nijmegen, The Netherlands
 ---
-
-Email: [isolde@donders.ru.nl](mailto:isolde@donders.ru.nl)
+Email: [isolde-labs@donders.ru.nl](mailto:isolde-labs@donders.ru.nl)
